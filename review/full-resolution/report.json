@@ -1,0 +1,726 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "source_scale": 1,
+  "pages": [
+    {
+      "book": "latomus1622",
+      "image": "n152",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n152/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_153",
+          "book": "latomus1622",
+          "plate": "153",
+          "band": "1",
+          "image": "n152",
+          "region": "b1",
+          "box": "88 146 781 1182",
+          "angle": "0.0",
+          "pitch": "28.77/28.42",
+          "rows": "36",
+          "cols": "24",
+          "uncertain": "0.244",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n152_b1",
+            "box": [
+              250,
+              418,
+              2230,
+              3380
+            ],
+            "angle": 0.7999999999999883,
+            "rows": 128,
+            "cols": 85,
+            "pitch_x": 22.95,
+            "pitch_y": 22.95,
+            "threshold": 0.569,
+            "uncertain": 1220,
+            "fill": 0.529,
+            "uncertain_fraction": 0.1121,
+            "grid": "candidates/woodcut/n152_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n152_b1",
+            "box": [
+              250,
+              418,
+              2230,
+              3380
+            ],
+            "angle": 0.0,
+            "rows": 167,
+            "cols": 99,
+            "pitch_x": 20.3,
+            "pitch_y": 17.51,
+            "threshold": 0.58,
+            "uncertain": 1496,
+            "fill": 0.54,
+            "uncertain_fraction": 0.0905,
+            "grid": "candidates/warped/n152_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2548,
+        3623
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n154",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n154/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_155",
+          "book": "latomus1622",
+          "plate": "155",
+          "band": "1",
+          "image": "n154",
+          "region": "b1",
+          "box": "78 131 775 1186",
+          "angle": "0.0",
+          "pitch": "34.0/29.12",
+          "rows": "36",
+          "cols": "21",
+          "uncertain": "0.253",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n154_b1",
+            "box": [
+              219,
+              373,
+              2216,
+              3389
+            ],
+            "angle": 0.7499999999999885,
+            "rows": 150,
+            "cols": 101,
+            "pitch_x": 19.73,
+            "pitch_y": 19.73,
+            "threshold": 0.553,
+            "uncertain": 1513,
+            "fill": 0.579,
+            "uncertain_fraction": 0.0999,
+            "grid": "candidates/woodcut/n154_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n154_b1",
+            "box": [
+              219,
+              373,
+              2216,
+              3389
+            ],
+            "angle": 0.0,
+            "rows": 168,
+            "cols": 101,
+            "pitch_x": 19.78,
+            "pitch_y": 17.65,
+            "threshold": 0.557,
+            "uncertain": 1519,
+            "fill": 0.589,
+            "uncertain_fraction": 0.0895,
+            "grid": "candidates/warped/n154_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2533,
+        3609
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n156",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n156/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_157",
+          "book": "latomus1622",
+          "plate": "157",
+          "band": "1",
+          "image": "n156",
+          "region": "b1",
+          "box": "57 163 759 1191",
+          "angle": "0.0",
+          "pitch": "10.53/9.35",
+          "rows": "110",
+          "cols": "67",
+          "uncertain": "0.131",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n156_b1",
+            "box": [
+              159,
+              464,
+              2168,
+              3405
+            ],
+            "angle": -0.800000000000006,
+            "rows": 232,
+            "cols": 160,
+            "pitch_x": 12.67,
+            "pitch_y": 12.67,
+            "threshold": 0.573,
+            "uncertain": 3293,
+            "fill": 0.627,
+            "uncertain_fraction": 0.0887,
+            "grid": "candidates/woodcut/n156_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n156_b1",
+            "box": [
+              159,
+              464,
+              2168,
+              3405
+            ],
+            "angle": 0.0,
+            "rows": 226,
+            "cols": 141,
+            "pitch_x": 14.33,
+            "pitch_y": 12.89,
+            "threshold": 0.569,
+            "uncertain": 2927,
+            "fill": 0.624,
+            "uncertain_fraction": 0.0919,
+            "grid": "candidates/warped/n156_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2532,
+        3624
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n158",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n158/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_159",
+          "book": "latomus1622",
+          "plate": "159",
+          "band": "1",
+          "image": "n158",
+          "region": "b1",
+          "box": "72 135 769 1178",
+          "angle": "0.0",
+          "pitch": "10.46/8.79",
+          "rows": "118",
+          "cols": "65",
+          "uncertain": "0.195",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n158_b1",
+            "box": [
+              206,
+              386,
+              2198,
+              3367
+            ],
+            "angle": 0.09999999999999076,
+            "rows": 168,
+            "cols": 113,
+            "pitch_x": 17.63,
+            "pitch_y": 17.63,
+            "threshold": 0.6,
+            "uncertain": 2806,
+            "fill": 0.573,
+            "uncertain_fraction": 0.1478,
+            "grid": "candidates/woodcut/n158_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n158_b1",
+            "box": [
+              206,
+              386,
+              2198,
+              3367
+            ],
+            "angle": 0.0,
+            "rows": 171,
+            "cols": 144,
+            "pitch_x": 13.9,
+            "pitch_y": 17.51,
+            "threshold": 0.6,
+            "uncertain": 3262,
+            "fill": 0.569,
+            "uncertain_fraction": 0.1325,
+            "grid": "candidates/warped/n158_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2547,
+        3609
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n160",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n160/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_161",
+          "book": "latomus1622",
+          "plate": "161",
+          "band": "1",
+          "image": "n160",
+          "region": "b1",
+          "box": "89 149 780 1180",
+          "angle": "0.0",
+          "pitch": "18.6/16.28",
+          "rows": "63",
+          "cols": "37",
+          "uncertain": "0.208",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n160_b1",
+            "box": [
+              255,
+              427,
+              2230,
+              3372
+            ],
+            "angle": -0.10000000000000853,
+            "rows": 101,
+            "cols": 70,
+            "pitch_x": 27.36,
+            "pitch_y": 27.36,
+            "threshold": 0.518,
+            "uncertain": 818,
+            "fill": 0.651,
+            "uncertain_fraction": 0.1157,
+            "grid": "candidates/woodcut/n160_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n160_b1",
+            "box": [
+              255,
+              427,
+              2230,
+              3372
+            ],
+            "angle": 0.0,
+            "rows": 106,
+            "cols": 73,
+            "pitch_x": 26.88,
+            "pitch_y": 27.61,
+            "threshold": 0.514,
+            "uncertain": 960,
+            "fill": 0.655,
+            "uncertain_fraction": 0.1241,
+            "grid": "candidates/warped/n160_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2577,
+        3623
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n162",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n162/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_163",
+          "book": "latomus1622",
+          "plate": "163",
+          "band": "1",
+          "image": "n162",
+          "region": "b1",
+          "box": "75 131 800 1178",
+          "angle": "0.0",
+          "pitch": "22.55/28.98",
+          "rows": "36",
+          "cols": "32",
+          "uncertain": "0.25",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n162_b1",
+            "box": [
+              212,
+              371,
+              2275,
+              3367
+            ],
+            "angle": -0.15000000000000835,
+            "rows": 226,
+            "cols": 157,
+            "pitch_x": 13.11,
+            "pitch_y": 13.11,
+            "threshold": 0.576,
+            "uncertain": 2780,
+            "fill": 0.593,
+            "uncertain_fraction": 0.0783,
+            "grid": "candidates/woodcut/n162_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n162_b1",
+            "box": [
+              212,
+              371,
+              2275,
+              3367
+            ],
+            "angle": 0.0,
+            "rows": 227,
+            "cols": 142,
+            "pitch_x": 14.46,
+            "pitch_y": 13.12,
+            "threshold": 0.58,
+            "uncertain": 2644,
+            "fill": 0.595,
+            "uncertain_fraction": 0.082,
+            "grid": "candidates/warped/n162_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2563,
+        3594
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n164",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n164/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_165",
+          "book": "latomus1622",
+          "plate": "165",
+          "band": "1",
+          "image": "n164",
+          "region": "b1",
+          "box": "68 160 770 1186",
+          "angle": "0.0",
+          "pitch": "47.07/47.26",
+          "rows": "21",
+          "cols": "15",
+          "uncertain": "0.302",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n164_b1",
+            "box": [
+              191,
+              455,
+              2201,
+              3390
+            ],
+            "angle": 0.9499999999999877,
+            "rows": 94,
+            "cols": 67,
+            "pitch_x": 29.99,
+            "pitch_y": 29.99,
+            "threshold": 0.525,
+            "uncertain": 737,
+            "fill": 0.555,
+            "uncertain_fraction": 0.117,
+            "grid": "candidates/woodcut/n164_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n164_b1",
+            "box": [
+              191,
+              455,
+              2201,
+              3390
+            ],
+            "angle": 0.0,
+            "rows": 94,
+            "cols": 78,
+            "pitch_x": 25.85,
+            "pitch_y": 31.27,
+            "threshold": 0.533,
+            "uncertain": 779,
+            "fill": 0.567,
+            "uncertain_fraction": 0.1062,
+            "grid": "candidates/warped/n164_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2548,
+        3594
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n166",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n166/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_167",
+          "book": "latomus1622",
+          "plate": "167",
+          "band": "1",
+          "image": "n166",
+          "region": "b1",
+          "box": "0 162 731 1181",
+          "angle": "0.0",
+          "pitch": "17.73/15.11",
+          "rows": "67",
+          "cols": "41",
+          "uncertain": "0.222",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n166_b1",
+            "box": [
+              136,
+              462,
+              2090,
+              3376
+            ],
+            "angle": 0.1999999999999904,
+            "rows": 131,
+            "cols": 88,
+            "pitch_x": 22.3,
+            "pitch_y": 22.3,
+            "threshold": 0.533,
+            "uncertain": 1217,
+            "fill": 0.597,
+            "uncertain_fraction": 0.1056,
+            "grid": "candidates/woodcut/n166_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n166_b1",
+            "box": [
+              136,
+              462,
+              2090,
+              3376
+            ],
+            "angle": 0.0,
+            "rows": 158,
+            "cols": 117,
+            "pitch_x": 16.64,
+            "pitch_y": 18.43,
+            "threshold": 0.545,
+            "uncertain": 1785,
+            "fill": 0.626,
+            "uncertain_fraction": 0.0966,
+            "grid": "candidates/warped/n166_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2503,
+        3609
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n168",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n168/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_169",
+          "book": "latomus1622",
+          "plate": "169",
+          "band": "1",
+          "image": "n168",
+          "region": "b1",
+          "box": "67 201 755 1196",
+          "angle": "0.0",
+          "pitch": "11.44/15.54",
+          "rows": "63",
+          "cols": "60",
+          "uncertain": "0.169",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n168_b1",
+            "box": [
+              190,
+              575,
+              2158,
+              3417
+            ],
+            "angle": -0.250000000000008,
+            "rows": 200,
+            "cols": 138,
+            "pitch_x": 14.16,
+            "pitch_y": 14.16,
+            "threshold": 0.573,
+            "uncertain": 2646,
+            "fill": 0.614,
+            "uncertain_fraction": 0.0959,
+            "grid": "candidates/woodcut/n168_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n168_b1",
+            "box": [
+              190,
+              575,
+              2158,
+              3417
+            ],
+            "angle": 0.0,
+            "rows": 159,
+            "cols": 124,
+            "pitch_x": 15.92,
+            "pitch_y": 17.74,
+            "threshold": 0.569,
+            "uncertain": 2144,
+            "fill": 0.617,
+            "uncertain_fraction": 0.1087,
+            "grid": "candidates/warped/n168_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2488,
+        3623
+      ]
+    },
+    {
+      "book": "latomus1622",
+      "image": "n170",
+      "source": "https://archive.org/details/MAB31962000742191Images/page/n170/mode/1up",
+      "previous": [
+        {
+          "name": "latomus1622_171",
+          "book": "latomus1622",
+          "plate": "171",
+          "band": "1",
+          "image": "n170",
+          "region": "b1",
+          "box": "68 141 754 1158",
+          "angle": "0.0",
+          "pitch": "21.3/16.94",
+          "rows": "60",
+          "cols": "32",
+          "uncertain": "0.214",
+          "status": "redo"
+        }
+      ],
+      "attempts": {
+        "woodcut": [
+          {
+            "name": "n170_b1",
+            "box": [
+              191,
+              401,
+              2155,
+              3310
+            ],
+            "angle": 0.5499999999999892,
+            "rows": 191,
+            "cols": 132,
+            "pitch_x": 14.82,
+            "pitch_y": 14.82,
+            "threshold": 0.576,
+            "uncertain": 2056,
+            "fill": 0.603,
+            "uncertain_fraction": 0.0815,
+            "grid": "candidates/woodcut/n170_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ],
+        "warped": [
+          {
+            "name": "n170_b1",
+            "box": [
+              191,
+              401,
+              2155,
+              3310
+            ],
+            "angle": 0.0,
+            "rows": 195,
+            "cols": 143,
+            "pitch_x": 13.76,
+            "pitch_y": 14.41,
+            "threshold": 0.58,
+            "uncertain": 2390,
+            "fill": 0.605,
+            "uncertain_fraction": 0.0857,
+            "grid": "candidates/warped/n170_b1.txt",
+            "review_status": "needs_grid_and_motif_review"
+          }
+        ]
+      },
+      "source_dimensions": [
+        2474,
+        3609
+      ]
+    }
+  ]
+}

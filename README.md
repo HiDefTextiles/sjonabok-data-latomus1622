@@ -8,3 +8,5 @@ First draft with 58 existing stitch grids from Sjónabók’s reading of the Cla
 - [Higher-resolution reread backlog](https://github.com/HiDefTextiles/Sjonabok/issues/118)
 
 The Sjónabók project read the Internet Archive scan with its woodcut reader. The existing grid files and chart review records come from [Sjónabók revision b4368ee4e7b0](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720). `books/images.csv` records source page links and `books/charts.csv` records plate, region, reader measurements and review status. The historical designs are public domain. This dataset links to the Clark scans, whose redistribution terms are unverified.
+
+[Full-resolution reread candidates and methods](review/full-resolution/README.md).
