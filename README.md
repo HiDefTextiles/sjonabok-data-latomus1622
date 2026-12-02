@@ -2,7 +2,7 @@
 
 First draft with 58 existing stitch grids from Sjónabók’s reading of the Clark Art Institute copy. The chart ledger includes 78 candidate readings marked `redo`.
 
-- [TXT gallery](https://sjonabok.github.io/sjonabok-data-latomus1622/)
+- [TXT gallery](https://sjonabok.github.io/data-latomus1622/)
 - [Source catalogue and references](metadata/README.md)
 - [Clark scan at Internet Archive](https://archive.org/details/MAB31962000742191Images)
 - [Higher-resolution reread backlog](https://github.com/sjonabok/Sjonabok/issues/118)
